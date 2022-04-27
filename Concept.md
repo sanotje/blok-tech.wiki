@@ -32,3 +32,8 @@ Zodat ik een indicatie krijg van de persoon die ik bij mijn kinderen achter laat
 ### Nanny research ###
 https://nannynina.nl/oppas/amsterdam/?gclid=CjwKCAjwsJ6TBhAIEiwAfl4TWAdADkQIm8yI3U50U-K7QG8ioYg6BMfzrr2kkf-b77v3ynU-WiSlpxoC9FgQAvD_BwE
 Deze website komt in de buurt van mijn concept. Je kunt zien welke mogelijke nanny's er in de buurt van je zijn. Je kunt verschillende profielen bekijken en contact opnemen met de nanny. Een van de verschillen met mijn concept is het kunnen matchen.
+
+## Requirements List ##
+Must have:
+Should have:
+Could have:

@@ -6,6 +6,7 @@ Stappen om een bestand in github te kopiëren en over te zetten naar mijn comput
 5.	Git remote -v gebruiken om te controleren of het gekoppeld is
 
 Wat voor documentatie is er en wat vind ik belangrijk
+
 **Read.me**
 -	Wat het is/doet
 -	Waarom (wiki)?

@@ -34,6 +34,7 @@ https://nannynina.nl/oppas/amsterdam/?gclid=CjwKCAjwsJ6TBhAIEiwAfl4TWAdADkQIm8yI
 Deze website komt in de buurt van mijn concept. Je kunt zien welke mogelijke nanny's er in de buurt van je zijn. Je kunt verschillende profielen bekijken en contact opnemen met de nanny. Een van de verschillen met mijn concept is het kunnen matchen.
 
 ## Requirements List ##
+**Job story**
 Wanneer ik een nanny nodig heb,
 Wil ik inloggen op de applicatie,
 Zodat ik een nanny op de applicatie kan vinden.

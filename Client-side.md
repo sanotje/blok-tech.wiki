@@ -1,0 +1,2 @@
+Progressive enhancedment: progressief verbeteren van een applicatie. Het verbeteren van de gebruikerservaring. Dit vindt plaats aan de client-side (browser)
+Een website bouwen die voor iedereen duidelijk is, toegankelijk is en makkelijk is voor gebruik. Elke gebruiker heeft zijn eigen ervaring op de website. Niet elke gebruiker heeft hetzelfde device en zo dus ook niet dezelfde ervaring op de website.

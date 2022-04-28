@@ -40,5 +40,12 @@ Wil ik inloggen op de applicatie,
 Zodat ik een nanny op de applicatie kan vinden.
 
 Must have:
+* 
+
 Should have:
+* 
+
 Could have:
+* 
+
+

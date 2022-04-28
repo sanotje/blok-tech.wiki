@@ -17,9 +17,9 @@ Wanneer ik in de middag moet werken kan ik de kinderen niet allen thuislaten,
 Dus wil ik een oppas vinden op de applicatie,
 Zodat ik gerust kan werken en weet dat mijn kinderen veilig zijn.
 
-Wanneer ik met de meiden uiteten wil gaan,
-Wil ik een nanny vinden op de applicatie,
-Zodat de kinderen veilig zijn zodat ik uiteten kan gaan.
+Wanneer ik een nanny nodig heb,
+Wil ik inloggen op de applicatie,
+Zodat ik een nanny op de applicatie kan vinden.
 
 Wanneer ik druk ben en elke donderdag een oppas nodig heb,
 Wil ik een oppas vinden op de applicatie die elke donderdag beschikbaar is,
@@ -34,6 +34,10 @@ https://nannynina.nl/oppas/amsterdam/?gclid=CjwKCAjwsJ6TBhAIEiwAfl4TWAdADkQIm8yI
 Deze website komt in de buurt van mijn concept. Je kunt zien welke mogelijke nanny's er in de buurt van je zijn. Je kunt verschillende profielen bekijken en contact opnemen met de nanny. Een van de verschillen met mijn concept is het kunnen matchen.
 
 ## Requirements List ##
+Wanneer ik een nanny nodig heb,
+Wil ik inloggen op de applicatie,
+Zodat ik een nanny op de applicatie kan vinden.
+
 Must have:
 Should have:
 Could have:

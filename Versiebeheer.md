@@ -5,7 +5,6 @@ Stappen om een bestand in github te kopiëren en over te zetten naar mijn comput
 4.	Ls -a om te kunnen zien wat erin staat, door de -a kun je ook de verborgen documenten zien
 5.	Git remote -v gebruiken om te controleren of het gekoppeld is
 
-
 Wat voor documentatie is er en wat vind ik belangrijk
 **Read.me**
 -	Wat het is/doet
